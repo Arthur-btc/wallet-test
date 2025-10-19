@@ -1,0 +1,34 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ScreenTitle renderiza o container e o texto 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": "white",
+      "borderBottomLeftRadius": 50,
+      "borderBottomRightRadius": 50,
+      "height": 180,
+      "justifyContent": "flex-end",
+      "left": 0,
+      "paddingBottom": 20,
+      "paddingLeft": 30,
+      "paddingRight": 30,
+      "paddingTop": 20,
+      "position": "absolute",
+      "right": 0,
+    }
+  }
+>
+  <Text
+    style={
+      {
+        "color": "#0CD1F9",
+        "fontSize": 18,
+      }
+    }
+  >
+    Carteira
+  </Text>
+</View>
+`;

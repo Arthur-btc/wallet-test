@@ -1,0 +1,50 @@
+{
+  "compilerOptions": {
+    "resolveJsonModule": true,
+    "baseUrl": "./",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@utils/*": [
+        "src/utils/*"
+      ],
+      "@styles/*": [
+        "src/styles/*"
+      ],
+      "@env": [
+        "src/env/index"
+      ],
+      "@database/*": [
+        "src/database/*"
+      ],
+      "@assets/*": [
+        "src/assets/*"
+      ],
+      "@components/*": [
+        "src/components/*"
+      ],
+      "@dto/*": [
+        "src/dto/*"
+      ],
+      "@context/*": [
+        "src/context/*"
+      ],
+      "@hoooks/*": [
+        "src/hoooks/*"
+      ],
+      "@services/*": [
+        "src/services/*"
+      ],
+      "@theme/*": [
+        "src/theme/*"
+      ],
+      "@screens/*": [
+        "src/mobile/screens/*"
+      ],
+      "@pages/*": [
+        "src/web/pages/*"
+      ],
+    }
+  },
+  "extends": "expo/tsconfig.base"
+}

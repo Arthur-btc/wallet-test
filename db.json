@@ -1,0 +1,11 @@
+{
+  "cards": [
+    {
+      "id": "4b26b964-3eab-439e-b79a-d48f716de258",
+      "number": "6362 9700 0045 7013",
+      "cvv": "456",
+      "expirationDate": "11/35",
+      "holderName": "John Doe"
+    }
+  ]
+}
